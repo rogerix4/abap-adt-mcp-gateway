@@ -1,0 +1,14 @@
+# 构建与配置
+node_modules/
+dist/
+*.log
+
+# 本地系统配置（含真实主机名）
+adt-mcp.config.jsonc
+adt-mcp.config.local.jsonc
+
+# 编辑器中转
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
